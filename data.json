@@ -37,13 +37,13 @@
       },
       {
         "type": "win",
-        "tier": "gold",
+        "tier": "silver",
         "opp": "ALA",
         "score": " (20\u201317)"
       },
       {
         "type": "loss",
-        "tier": "black",
+        "tier": "bronze",
         "opp": "AUB",
         "score": " (24\u201327)"
       },
@@ -61,7 +61,7 @@
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "black",
         "opp": "MIZ",
         "score": " (48\u201321)"
       },
@@ -70,6 +70,12 @@
         "tier": "black",
         "opp": "SC",
         "score": " (34\u20136)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "GT",
+        "score": " (63\u20130)"
       }
     ]
   },
@@ -129,7 +135,7 @@
       },
       {
         "type": "win",
-        "tier": "silver",
+        "tier": "gold",
         "opp": "BYU",
         "score": " (28\u201320)"
       },
@@ -144,6 +150,12 @@
         "tier": "black",
         "opp": "TCU",
         "score": " (38\u201317)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "WVU",
+        "score": " (52\u201328)"
       }
     ]
   },
@@ -191,7 +203,7 @@
       },
       {
         "type": "loss",
-        "tier": "silver",
+        "tier": "gold",
         "opp": "BYU",
         "score": " (24\u201328)"
       },
@@ -218,6 +230,12 @@
         "tier": "black",
         "opp": "SMU",
         "score": " (24\u20133)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SYR",
+        "score": " (52\u201317)"
       }
     ]
   },
@@ -292,6 +310,12 @@
         "tier": "black",
         "opp": "VT",
         "score": " (28\u201320)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "BC",
+        "score": " (45\u201311)"
       }
     ]
   },
@@ -309,7 +333,7 @@
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "OSU",
         "score": " (24\u201323)"
       },
@@ -351,7 +375,7 @@
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "black",
         "opp": "MIZ",
         "score": " (34\u201320)"
       },
@@ -366,85 +390,17 @@
         "tier": "black",
         "opp": "ARK",
         "score": " (45\u20133)"
-      }
-    ]
-  },
-  {
-    "rank": 6,
-    "team_id": "333",
-    "name": "Alabama",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "badges": [
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "ECU",
-        "score": " (48\u201310)"
-      },
-      {
-        "type": "win",
-        "tier": "bronze",
-        "opp": "UK",
-        "score": " (45\u201317)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "FSU",
-        "score": " (50\u201336)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "SC",
-        "score": " (49\u201318)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MSST",
-        "score": " (56\u201323)"
-      },
-      {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "UGA",
-        "score": " (17\u201320)"
-      },
-      {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "TENN",
-        "score": " (10\u201326)"
       },
       {
         "type": "win",
         "tier": "black",
         "opp": "TA&M",
-        "score": " (31\u201320)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "LSU",
-        "score": " (31\u201313)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "VAN",
-        "score": " (21\u20136)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "UTC",
-        "score": " (47\u20130)"
+        "score": " (16\u20136)"
       }
     ]
   },
   {
-    "rank": 7,
+    "rank": 6,
     "team_id": "2633",
     "name": "Tennessee",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
@@ -475,7 +431,7 @@
       },
       {
         "type": "win",
-        "tier": "black",
+        "tier": "bronze",
         "opp": "AUB",
         "score": " (24\u201314)"
       },
@@ -487,7 +443,7 @@
       },
       {
         "type": "win",
-        "tier": "gold",
+        "tier": "silver",
         "opp": "ALA",
         "score": " (26\u201310)"
       },
@@ -514,11 +470,17 @@
         "tier": "black",
         "opp": "LSU",
         "score": " (27\u201313)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "VAN",
+        "score": " (26\u201312)"
       }
     ]
   },
   {
-    "rank": 8,
+    "rank": 7,
     "team_id": "154",
     "name": "Wake Forest",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
@@ -543,7 +505,7 @@
       },
       {
         "type": "win",
-        "tier": "silver",
+        "tier": "black",
         "opp": "LOU",
         "score": " (30\u201327)"
       },
@@ -588,11 +550,17 @@
         "tier": "black",
         "opp": "GT",
         "score": " (50\u201329)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "DUKE",
+        "score": " (31\u20137)"
       }
     ]
   },
   {
-    "rank": 9,
+    "rank": 8,
     "team_id": "2641",
     "name": "Texas Tech",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
@@ -662,85 +630,17 @@
         "tier": "black",
         "opp": "BAY",
         "score": " (20\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "TCU",
+        "score": " (48\u201327)"
       }
     ]
   },
   {
-    "rank": 10,
-    "team_id": "26",
-    "name": "UCLA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-    "badges": [
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "CAL",
-        "score": " (45\u201324)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "SDSU",
-        "score": " (28\u201310)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "PUR",
-        "score": " (52\u201338)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MD",
-        "score": " (54\u20133)"
-      },
-      {
-        "type": "win",
-        "tier": "silver",
-        "opp": "ORE",
-        "score": " (17\u201315)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "WIS",
-        "score": " (17\u20137)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MSU",
-        "score": " (28\u201310)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "NEV",
-        "score": " (27\u20130)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MINN",
-        "score": " (34\u201320)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "ILL",
-        "score": " (22\u201314)"
-      },
-      {
-        "type": "loss",
-        "tier": "black",
-        "opp": "MICH",
-        "score": " (16\u201318)"
-      }
-    ]
-  },
-  {
-    "rank": 11,
+    "rank": 9,
     "team_id": "252",
     "name": "BYU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
@@ -810,11 +710,17 @@
         "tier": "black",
         "opp": "KU",
         "score": " (31\u201329)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "CIN",
+        "score": " (42\u201310)"
       }
     ]
   },
   {
-    "rank": 12,
+    "rank": 10,
     "team_id": "84",
     "name": "Indiana",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
@@ -851,13 +757,13 @@
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "black",
         "opp": "NEB",
         "score": " (20\u201317)"
       },
       {
         "type": "loss",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "OSU",
         "score": " (15\u201319)"
       },
@@ -881,14 +787,20 @@
       },
       {
         "type": "loss",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "WASH",
         "score": " (24\u201327)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "PUR",
+        "score": " (41\u201314)"
       }
     ]
   },
   {
-    "rank": 13,
+    "rank": 11,
     "team_id": "2294",
     "name": "Iowa",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
@@ -919,13 +831,13 @@
       },
       {
         "type": "loss",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "OSU",
         "score": " (14\u201331)"
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "WASH",
         "score": " (41\u201324)"
       },
@@ -958,85 +870,17 @@
         "tier": "black",
         "opp": "ILL",
         "score": " (34\u201317)"
-      }
-    ]
-  },
-  {
-    "rank": 14,
-    "team_id": "2483",
-    "name": "Oregon",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-    "badges": [
-      {
-        "type": "win",
-        "tier": "bronze",
-        "opp": "BOIS",
-        "score": " (34\u201327)"
-      },
-      {
-        "type": "loss",
-        "tier": "black",
-        "opp": "OKST",
-        "score": " (31\u201339)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "PRST",
-        "score": " (84\u20130)"
-      },
-      {
-        "type": "win",
-        "tier": "silver",
-        "opp": "USC",
-        "score": " (41\u201327)"
-      },
-      {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "UCLA",
-        "score": " (15\u201317)"
-      },
-      {
-        "type": "win",
-        "tier": "bronze",
         "opp": "NEB",
-        "score": " (17\u201314)"
-      },
-      {
-        "type": "loss",
-        "tier": "black",
-        "opp": "ILL",
-        "score": " (10\u201321)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "NU",
-        "score": " (34\u201326)"
-      },
-      {
-        "type": "win",
-        "tier": "bronze",
-        "opp": "OSU",
-        "score": " (41\u201328)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MICH",
         "score": " (31\u20137)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MSU",
-        "score": " (45\u20137)"
       }
     ]
   },
   {
-    "rank": 15,
+    "rank": 12,
     "team_id": "30",
     "name": "USC",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
@@ -1067,13 +911,13 @@
       },
       {
         "type": "loss",
-        "tier": "silver",
+        "tier": "bronze",
         "opp": "ORE",
         "score": " (27\u201341)"
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "WASH",
         "score": " (25\u201321)"
       },
@@ -1091,13 +935,13 @@
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "silver",
         "opp": "OSU",
         "score": " (30\u201318)"
       },
       {
         "type": "loss",
-        "tier": "silver",
+        "tier": "gold",
         "opp": "IU",
         "score": " (13\u201327)"
       },
@@ -1106,11 +950,97 @@
         "tier": "black",
         "opp": "MD",
         "score": " (35\u201321)"
+      },
+      {
+        "type": "win",
+        "tier": "silver",
+        "opp": "UCLA",
+        "score": " (45\u201310)"
       }
     ]
   },
   {
-    "rank": 16,
+    "rank": 13,
+    "team_id": "333",
+    "name": "Alabama",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+    "badges": [
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "ECU",
+        "score": " (48\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "bronze",
+        "opp": "UK",
+        "score": " (45\u201317)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "FSU",
+        "score": " (50\u201336)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SC",
+        "score": " (49\u201318)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MSST",
+        "score": " (56\u201323)"
+      },
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "UGA",
+        "score": " (17\u201320)"
+      },
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "TENN",
+        "score": " (10\u201326)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "TA&M",
+        "score": " (31\u201320)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "LSU",
+        "score": " (31\u201313)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "VAN",
+        "score": " (21\u20136)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "UTC",
+        "score": " (47\u20130)"
+      },
+      {
+        "type": "loss",
+        "tier": "bronze",
+        "opp": "AUB",
+        "score": " (23\u201330)"
+      }
+    ]
+  },
+  {
+    "rank": 14,
     "team_id": "12",
     "name": "Arizona",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
@@ -1123,7 +1053,7 @@
       },
       {
         "type": "loss",
-        "tier": "silver",
+        "tier": "gold",
         "opp": "BYU",
         "score": " (17\u201328)"
       },
@@ -1180,11 +1110,97 @@
         "tier": "black",
         "opp": "KSU",
         "score": " (35\u201328)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "ASU",
+        "score": " (42\u201321)"
       }
     ]
   },
   {
-    "rank": 17,
+    "rank": 15,
+    "team_id": "26",
+    "name": "UCLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "badges": [
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "CAL",
+        "score": " (45\u201324)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SDSU",
+        "score": " (28\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "PUR",
+        "score": " (52\u201338)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MD",
+        "score": " (54\u20133)"
+      },
+      {
+        "type": "win",
+        "tier": "bronze",
+        "opp": "ORE",
+        "score": " (17\u201315)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "WIS",
+        "score": " (17\u20137)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MSU",
+        "score": " (28\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "NEV",
+        "score": " (27\u20130)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MINN",
+        "score": " (34\u201320)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "ILL",
+        "score": " (22\u201314)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "MICH",
+        "score": " (16\u201318)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "USC",
+        "score": " (10\u201345)"
+      }
+    ]
+  },
+  {
+    "rank": 16,
     "team_id": "248",
     "name": "Houston",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
@@ -1254,85 +1270,17 @@
         "tier": "black",
         "opp": "WVU",
         "score": " (34\u201331)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "BAY",
+        "score": " (30\u201327)"
       }
     ]
   },
   {
-    "rank": 18,
-    "team_id": "97",
-    "name": "Louisville",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-    "badges": [
-      {
-        "type": "loss",
-        "tier": "bronze",
-        "opp": "MISS",
-        "score": " (38\u201341)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "VILL",
-        "score": " (59\u201313)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "SMU",
-        "score": " (41\u201331)"
-      },
-      {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "WAKE",
-        "score": " (27\u201330)"
-      },
-      {
-        "type": "loss",
-        "tier": "black",
-        "opp": "NCSU",
-        "score": " (28\u201331)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "FSU",
-        "score": " (44\u201320)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "SYR",
-        "score": " (34\u201326)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "STAN",
-        "score": " (52\u201324)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "GT",
-        "score": " (44\u201317)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "UNC",
-        "score": " (16\u201314)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "PITT",
-        "score": " (42\u201310)"
-      }
-    ]
-  },
-  {
-    "rank": 19,
+    "rank": 17,
     "team_id": "201",
     "name": "Oklahoma",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
@@ -1402,11 +1350,17 @@
         "tier": "black",
         "opp": "TA&M",
         "score": " (28\u20137)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MIZ",
+        "score": " (34\u201331)"
       }
     ]
   },
   {
-    "rank": 20,
+    "rank": 18,
     "team_id": "57",
     "name": "Florida",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
@@ -1425,7 +1379,7 @@
       },
       {
         "type": "win",
-        "tier": "black",
+        "tier": "bronze",
         "opp": "AUB",
         "score": " (44\u201339)"
       },
@@ -1437,7 +1391,7 @@
       },
       {
         "type": "loss",
-        "tier": "bronze",
+        "tier": "black",
         "opp": "MIZ",
         "score": " (17\u201345)"
       },
@@ -1476,11 +1430,257 @@
         "tier": "black",
         "opp": "VAN",
         "score": " (34\u201327)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "FSU",
+        "score": " (26\u201310)"
+      }
+    ]
+  },
+  {
+    "rank": 19,
+    "team_id": "264",
+    "name": "Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "badges": [
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "WSU",
+        "score": " (24\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "USU",
+        "score": " (16\u201314)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "EWU",
+        "score": " (48\u201316)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "MINN",
+        "score": " (24\u201327)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "USC",
+        "score": " (21\u201325)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "IOWA",
+        "score": " (24\u201341)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "PUR",
+        "score": " (38\u201326)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "NEB",
+        "score": " (17\u201310)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "PSU",
+        "score": " (25\u201328)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MSU",
+        "score": " (21\u201314)"
+      },
+      {
+        "type": "win",
+        "tier": "gold",
+        "opp": "IU",
+        "score": " (27\u201324)"
+      },
+      {
+        "type": "win",
+        "tier": "bronze",
+        "opp": "ORE",
+        "score": " (33\u201327)"
+      }
+    ]
+  },
+  {
+    "rank": 20,
+    "team_id": "194",
+    "name": "Ohio State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "badges": [
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "BALL",
+        "score": " (56\u20133)"
+      },
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "TEX",
+        "score": " (23\u201324)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "KENT",
+        "score": " (59\u20133)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "ILL",
+        "score": " (42\u201319)"
+      },
+      {
+        "type": "win",
+        "tier": "silver",
+        "opp": "IOWA",
+        "score": " (31\u201314)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MD",
+        "score": " (45\u201316)"
+      },
+      {
+        "type": "win",
+        "tier": "gold",
+        "opp": "IU",
+        "score": " (19\u201315)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "USC",
+        "score": " (18\u201330)"
+      },
+      {
+        "type": "loss",
+        "tier": "bronze",
+        "opp": "ORE",
+        "score": " (28\u201341)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "NU",
+        "score": " (28\u201319)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "NEB",
+        "score": " (28\u201331)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MICH",
+        "score": " (45\u20130)"
       }
     ]
   },
   {
     "rank": 21,
+    "team_id": "2483",
+    "name": "Oregon",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "badges": [
+      {
+        "type": "win",
+        "tier": "bronze",
+        "opp": "BOIS",
+        "score": " (34\u201327)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "OKST",
+        "score": " (31\u201339)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "PRST",
+        "score": " (84\u20130)"
+      },
+      {
+        "type": "win",
+        "tier": "silver",
+        "opp": "USC",
+        "score": " (41\u201327)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "UCLA",
+        "score": " (15\u201317)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "NEB",
+        "score": " (17\u201314)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "ILL",
+        "score": " (10\u201321)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "NU",
+        "score": " (34\u201326)"
+      },
+      {
+        "type": "win",
+        "tier": "silver",
+        "opp": "OSU",
+        "score": " (41\u201328)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MICH",
+        "score": " (31\u20137)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MSU",
+        "score": " (45\u20137)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "WASH",
+        "score": " (27\u201333)"
+      }
+    ]
+  },
+  {
+    "rank": 22,
     "team_id": "2335",
     "name": "Liberty",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
@@ -1550,18 +1750,24 @@
         "tier": "black",
         "opp": "WKU",
         "score": " (45\u201314)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MOST",
+        "score": " (52\u201329)"
       }
     ]
   },
   {
-    "rank": 22,
+    "rank": 23,
     "team_id": "68",
     "name": "Boise State",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
     "badges": [
       {
         "type": "loss",
-        "tier": "silver",
+        "tier": "bronze",
         "opp": "ORE",
         "score": " (27\u201334)"
       },
@@ -1624,18 +1830,24 @@
         "tier": "black",
         "opp": "SDSU",
         "score": " (20\u201322)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "CSU",
+        "score": " (49\u201328)"
       }
     ]
   },
   {
-    "rank": 23,
+    "rank": 24,
     "team_id": "145",
     "name": "Ole Miss",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
     "badges": [
       {
         "type": "win",
-        "tier": "silver",
+        "tier": "black",
         "opp": "LOU",
         "score": " (41\u201338)"
       },
@@ -1665,7 +1877,7 @@
       },
       {
         "type": "win",
-        "tier": "bronze",
+        "tier": "black",
         "opp": "MIZ",
         "score": " (31\u20133)"
       },
@@ -1677,7 +1889,7 @@
       },
       {
         "type": "win",
-        "tier": "black",
+        "tier": "bronze",
         "opp": "AUB",
         "score": " (45\u201315)"
       },
@@ -1698,159 +1910,177 @@
         "tier": "black",
         "opp": "WOF",
         "score": " (59\u201317)"
-      }
-    ]
-  },
-  {
-    "rank": 24,
-    "team_id": "142",
-    "name": "Missouri",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-    "badges": [
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "UAPB",
-        "score": " (54\u201314)"
       },
       {
         "type": "win",
-        "tier": "black",
-        "opp": "KU",
-        "score": " (38\u201321)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "TROY",
-        "score": " (27\u201317)"
-      },
-      {
-        "type": "loss",
         "tier": "black",
         "opp": "MSST",
-        "score": " (24\u201331)"
-      },
-      {
-        "type": "win",
-        "tier": "silver",
-        "opp": "FLA",
-        "score": " (45\u201317)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "TA&M",
-        "score": " (27\u20136)"
-      },
-      {
-        "type": "loss",
-        "tier": "bronze",
-        "opp": "MISS",
-        "score": " (3\u201331)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "ARK",
-        "score": " (34\u201310)"
-      },
-      {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "TEX",
-        "score": " (20\u201334)"
-      },
-      {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "UGA",
-        "score": " (21\u201348)"
-      },
-      {
-        "type": "win",
-        "tier": "bronze",
-        "opp": "UK",
-        "score": " (28\u201314)"
+        "score": " (41\u201317)"
       }
     ]
   },
   {
     "rank": 25,
-    "team_id": "194",
-    "name": "Ohio State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "team_id": "2",
+    "name": "Auburn",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
     "badges": [
       {
         "type": "win",
         "tier": "black",
-        "opp": "BALL",
-        "score": " (56\u20133)"
+        "opp": "BAY",
+        "score": " (17\u201316)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "USM",
+        "score": " (43\u20138)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "FLA",
+        "score": " (39\u201344)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "VAN",
+        "score": " (21\u201315)"
       },
       {
         "type": "loss",
         "tier": "gold",
-        "opp": "TEX",
-        "score": " (23\u201324)"
+        "opp": "TENN",
+        "score": " (14\u201324)"
       },
       {
         "type": "win",
-        "tier": "black",
-        "opp": "KENT",
-        "score": " (59\u20133)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "ILL",
-        "score": " (42\u201319)"
-      },
-      {
-        "type": "win",
-        "tier": "silver",
-        "opp": "IOWA",
-        "score": " (31\u201314)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MD",
-        "score": " (45\u201316)"
-      },
-      {
-        "type": "win",
-        "tier": "silver",
-        "opp": "IU",
-        "score": " (19\u201315)"
+        "tier": "gold",
+        "opp": "UGA",
+        "score": " (27\u201324)"
       },
       {
         "type": "loss",
-        "tier": "silver",
-        "opp": "USC",
-        "score": " (18\u201330)"
-      },
-      {
-        "type": "loss",
-        "tier": "silver",
-        "opp": "ORE",
-        "score": " (28\u201341)"
-      },
-      {
-        "type": "win",
         "tier": "black",
-        "opp": "NU",
-        "score": " (28\u201319)"
+        "opp": "LSU",
+        "score": " (17\u201338)"
       },
       {
         "type": "loss",
         "tier": "bronze",
-        "opp": "NEB",
-        "score": " (28\u201331)"
+        "opp": "MISS",
+        "score": " (15\u201345)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "ARK",
+        "score": " (26\u201323)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "MSST",
+        "score": " (41\u20139)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SAM",
+        "score": " (59\u201317)"
+      },
+      {
+        "type": "win",
+        "tier": "silver",
+        "opp": "ALA",
+        "score": " (30\u201323)"
       }
     ]
   },
   {
     "rank": 26,
+    "team_id": "96",
+    "name": "Kentucky",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+    "badges": [
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "YSU",
+        "score": " (45\u201313)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "ALA",
+        "score": " (17\u201345)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "TA&M",
+        "score": " (31\u201321)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "USA",
+        "score": " (45\u201321)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SC",
+        "score": " (35\u201334)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "LSU",
+        "score": " (35\u201334)"
+      },
+      {
+        "type": "win",
+        "tier": "silver",
+        "opp": "OU",
+        "score": " (21\u201313)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "VAN",
+        "score": " (34\u201317)"
+      },
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "TENN",
+        "score": " (6\u201334)"
+      },
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "FLA",
+        "score": " (14\u201321)"
+      },
+      {
+        "type": "loss",
+        "tier": "black",
+        "opp": "MIZ",
+        "score": " (14\u201328)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "LOU",
+        "score": " (24\u201321)"
+      }
+    ]
+  },
+  {
+    "rank": 27,
     "team_id": "167",
     "name": "New Mexico",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
@@ -1893,7 +2123,7 @@
       },
       {
         "type": "win",
-        "tier": "black",
+        "tier": "bronze",
         "opp": "NDSU",
         "score": " (21\u201316)"
       },
@@ -1920,80 +2150,12 @@
         "tier": "black",
         "opp": "WYO",
         "score": " (24\u201317)"
-      }
-    ]
-  },
-  {
-    "rank": 27,
-    "team_id": "158",
-    "name": "Nebraska",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-    "badges": [
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "OHIO",
-        "score": " (49\u201321)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "BGSU",
-        "score": " (56\u20137)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "UND",
-        "score": " (34\u20137)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MSU",
-        "score": " (31\u201313)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "MD",
-        "score": " (48\u201323)"
-      },
-      {
-        "type": "loss",
-        "tier": "silver",
-        "opp": "IU",
-        "score": " (17\u201320)"
-      },
-      {
-        "type": "loss",
-        "tier": "silver",
-        "opp": "ORE",
-        "score": " (14\u201317)"
-      },
-      {
-        "type": "loss",
-        "tier": "bronze",
-        "opp": "WASH",
-        "score": " (10\u201317)"
-      },
-      {
-        "type": "loss",
-        "tier": "black",
-        "opp": "ILL",
-        "score": " (13\u201324)"
-      },
-      {
-        "type": "win",
-        "tier": "black",
-        "opp": "RUTG",
-        "score": " (31\u20130)"
-      },
-      {
-        "type": "win",
-        "tier": "bronze",
-        "opp": "OSU",
-        "score": " (31\u201328)"
+        "opp": "AFA",
+        "score": " (42\u201319)"
       }
     ]
   },
@@ -2068,154 +2230,172 @@
         "tier": "black",
         "opp": "UAB",
         "score": " (19\u201317)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "TLSA",
+        "score": " (28\u201322)"
       }
     ]
   },
   {
     "rank": 29,
-    "team_id": "96",
-    "name": "Kentucky",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+    "team_id": "2649",
+    "name": "Toledo",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
     "badges": [
       {
+        "type": "loss",
+        "tier": "black",
+        "opp": "MSU",
+        "score": " (20\u201330)"
+      },
+      {
         "type": "win",
         "tier": "black",
-        "opp": "YSU",
-        "score": " (45\u201313)"
+        "opp": "CCSU",
+        "score": " (63\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "TEM",
+        "score": " (49\u201348)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SDSU",
+        "score": " (41\u201316)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "BALL",
+        "score": " (39\u201324)"
       },
       {
         "type": "loss",
-        "tier": "gold",
-        "opp": "ALA",
-        "score": " (17\u201345)"
+        "tier": "black",
+        "opp": "BUFF",
+        "score": " (8\u201323)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "TA&M",
-        "score": " (31\u201321)"
+        "opp": "EMU",
+        "score": " (34\u201314)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "USA",
-        "score": " (45\u201321)"
+        "opp": "WMU",
+        "score": " (45\u201338)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "SC",
-        "score": " (35\u201334)"
+        "opp": "SAC",
+        "score": " (20\u201317)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "LSU",
-        "score": " (35\u201334)"
-      },
-      {
-        "type": "win",
-        "tier": "silver",
-        "opp": "OU",
-        "score": " (21\u201313)"
+        "opp": "MASS",
+        "score": " (24\u20130)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "VAN",
-        "score": " (34\u201317)"
+        "opp": "BGSU",
+        "score": " (19\u20130)"
       },
       {
-        "type": "loss",
-        "tier": "gold",
-        "opp": "TENN",
-        "score": " (6\u201334)"
-      },
-      {
-        "type": "loss",
-        "tier": "silver",
-        "opp": "FLA",
-        "score": " (14\u201321)"
-      },
-      {
-        "type": "loss",
-        "tier": "bronze",
-        "opp": "MIZ",
-        "score": " (14\u201328)"
+        "type": "win",
+        "tier": "black",
+        "opp": "OHIO",
+        "score": " (34\u201331)"
       }
     ]
   },
   {
     "rank": 30,
-    "team_id": "264",
-    "name": "Washington",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "team_id": "2449",
+    "name": "North Dakota State N Dakota St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
     "badges": [
       {
         "type": "win",
         "tier": "black",
-        "opp": "WSU",
-        "score": " (24\u201310)"
+        "opp": "JXST",
+        "score": " (33\u20137)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "USU",
-        "score": " (16\u201314)"
+        "opp": "FOR",
+        "score": " (38\u20130)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "EWU",
-        "score": " (48\u201316)"
+        "opp": "AFA",
+        "score": " (38\u201332)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SAC",
+        "score": " (31\u201310)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "WYO",
+        "score": " (28\u20130)"
       },
       {
         "type": "loss",
         "tier": "black",
-        "opp": "MINN",
-        "score": " (24\u201327)"
-      },
-      {
-        "type": "loss",
-        "tier": "silver",
-        "opp": "USC",
-        "score": " (21\u201325)"
-      },
-      {
-        "type": "loss",
-        "tier": "silver",
-        "opp": "IOWA",
-        "score": " (24\u201341)"
+        "opp": "UNLV",
+        "score": " (7\u201313)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "PUR",
-        "score": " (38\u201326)"
+        "opp": "NEV",
+        "score": " (31\u201317)"
       },
       {
-        "type": "win",
+        "type": "loss",
         "tier": "bronze",
-        "opp": "NEB",
-        "score": " (17\u201310)"
-      },
-      {
-        "type": "loss",
-        "tier": "black",
-        "opp": "PSU",
-        "score": " (25\u201328)"
+        "opp": "UNM",
+        "score": " (16\u201321)"
       },
       {
         "type": "win",
         "tier": "black",
-        "opp": "MSU",
-        "score": " (21\u201314)"
+        "opp": "UTEP",
+        "score": " (31\u20137)"
       },
       {
         "type": "win",
-        "tier": "silver",
-        "opp": "IU",
-        "score": " (27\u201324)"
+        "tier": "black",
+        "opp": "HAW",
+        "score": " (21\u201313)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "NIU",
+        "score": " (31\u201325)"
+      },
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "SJSU",
+        "score": " (38\u201331)"
       }
     ]
   }
