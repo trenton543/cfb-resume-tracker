@@ -32,49 +32,98 @@
     "team_id": "251",
     "name": "Texas",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "win",
+        "tier": "bronze",
+        "opp": "BOIS",
+        "score": " (44\u201318)"
+      }
+    ]
   },
   {
     "rank": 6,
     "team_id": "2390",
     "name": "Miami",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "win",
+        "tier": "gold",
+        "opp": "TTU",
+        "score": " (35\u201333)"
+      }
+    ]
   },
   {
     "rank": 7,
     "team_id": "2633",
     "name": "Tennessee",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "loss",
+        "tier": "silver",
+        "opp": "IOWA",
+        "score": " (24\u201325)"
+      }
+    ]
   },
   {
     "rank": 8,
     "team_id": "84",
     "name": "Indiana",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "BYU",
+        "score": " (21\u201331)"
+      }
+    ]
   },
   {
     "rank": 9,
     "team_id": "2641",
     "name": "Texas Tech",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "MIA",
+        "score": " (33\u201335)"
+      }
+    ]
   },
   {
     "rank": 10,
     "team_id": "252",
     "name": "BYU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "win",
+        "tier": "gold",
+        "opp": "IU",
+        "score": " (31\u201321)"
+      }
+    ]
   },
   {
     "rank": 11,
     "team_id": "2294",
     "name": "Iowa",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "win",
+        "tier": "gold",
+        "opp": "TENN",
+        "score": " (25\u201324)"
+      }
+    ]
   },
   {
     "rank": 12,
@@ -88,7 +137,14 @@
     "team_id": "333",
     "name": "Alabama",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "win",
+        "tier": "black",
+        "opp": "CIN",
+        "score": " (37\u201327)"
+      }
+    ]
   },
   {
     "rank": 14,
@@ -144,7 +200,14 @@
     "team_id": "68",
     "name": "Boise State",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-    "badges": []
+    "badges": [
+      {
+        "type": "loss",
+        "tier": "gold",
+        "opp": "TEX",
+        "score": " (18\u201344)"
+      }
+    ]
   },
   {
     "rank": 22,
